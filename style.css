@@ -1,0 +1,116 @@
+/* ===== HERO BUTTONS ===== */
+
+.buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin-top:35px;
+}
+
+.btn{
+padding:15px 28px;
+border-radius:14px;
+font-weight:600;
+text-decoration:none;
+color:#fff;
+transition:.35s;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+min-width:140px;
+}
+
+.whatsapp{
+background:#25D366;
+}
+
+.telegram{
+background:#229ED9;
+}
+
+.facebook{
+background:#1877F2;
+}
+
+.email{
+background:#7C3AED;
+}
+
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 40px rgba(59,130,246,.35);
+}
+
+/* ===== RIGHT CARD ===== */
+
+.hero-right{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.gift-card{
+width:360px;
+padding:40px 30px;
+border-radius:28px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+text-align:center;
+transition:.4s;
+}
+
+.gift-card:hover{
+transform:translateY(-10px);
+border-color:#3B82F6;
+box-shadow:0 20px 60px rgba(59,130,246,.25);
+}
+
+.gift-icon{
+font-size:70px;
+margin-bottom:20px;
+animation:floatGift 3s ease-in-out infinite;
+}
+
+.gift-card h2{
+font-size:30px;
+margin-bottom:15px;
+}
+
+.gift-card p{
+color:#cbd5e1;
+line-height:1.8;
+}
+
+@keyframes floatGift{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.buttons{
+justify-content:center;
+}
+
+.gift-card{
+width:100%;
+max-width:360px;
+margin-top:40px;
+}
+
+}
